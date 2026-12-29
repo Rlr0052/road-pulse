@@ -1,0 +1,4 @@
+{
+  "setup": "flutter pub get --enforce-lockfile",
+  "timeoutMinutes": 10
+}
